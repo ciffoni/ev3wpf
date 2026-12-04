@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\Aluno\\source\\repos\\ev3wpf\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{4A984D1F-F074-4047-BD98-85E344B2E54A}|ev3wpf\\ev3wpf.csproj|c:\\users\\aluno\\source\\repos\\ev3wpf\\ev3wpf\\ev3wpf.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4A984D1F-F074-4047-BD98-85E344B2E54A}|ev3wpf\\ev3wpf.csproj|solutionrelative:ev3wpf\\ev3wpf.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{4A984D1F-F074-4047-BD98-85E344B2E54A}|ev3wpf\\ev3wpf.csproj|c:\\users\\aluno\\source\\repos\\ev3wpf\\ev3wpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4A984D1F-F074-4047-BD98-85E344B2E54A}|ev3wpf\\ev3wpf.csproj|solutionrelative:ev3wpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -18,11 +22,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
+              "Title": "ev3wpf",
+              "DocumentMoniker": "C:\\Users\\Aluno\\source\\repos\\ev3wpf\\ev3wpf\\ev3wpf.csproj",
+              "RelativeDocumentMoniker": "ev3wpf\\ev3wpf.csproj",
+              "ToolTip": "C:\\Users\\Aluno\\source\\repos\\ev3wpf\\ev3wpf\\ev3wpf.csproj",
+              "RelativeToolTip": "ev3wpf\\ev3wpf.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-03T23:48:13.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "C:\\Users\\Aluno\\source\\repos\\ev3wpf\\ev3wpf\\MainWindow.xaml",
               "RelativeDocumentMoniker": "ev3wpf\\MainWindow.xaml",
@@ -34,13 +51,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Aluno\\source\\repos\\ev3wpf\\ev3wpf\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "ev3wpf\\MainWindow.xaml.cs",
               "ToolTip": "C:\\Users\\Aluno\\source\\repos\\ev3wpf\\ev3wpf\\MainWindow.xaml.cs",
               "RelativeToolTip": "ev3wpf\\MainWindow.xaml.cs",
-              "ViewState": "AQIAACUAAAAAAAAAAAA/wGEAAAAJAAAA",
+              "ViewState": "AQIAAEQAAAAAAAAAAADwv0cAAAA+AAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-03T22:32:47.5Z",
               "EditorCaption": ""
